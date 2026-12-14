@@ -1,0 +1,9 @@
+{
+  "versionName": "1.0.1",
+  "versionCode": 13,
+  "packageName": "io.github.jstetgse.mediadownloader",
+  "sourceRepo": "jstetgse/Media-Downloader-Android",
+  "releaseRepo": "jstetgse/Media-Downloader-Releases",
+  "tag": "android-v1.0.1",
+  "make_latest": "false"
+}

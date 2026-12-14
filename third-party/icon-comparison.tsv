@@ -1,0 +1,24 @@
+Android resource	Google Material Icons 4.0.0 SVG	SVG SHA-256
+classic_back.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/navigation/arrow_back/materialicons/24px.svg	e1590e051f577d02ec994e7cc6005a2bc96407a3d1ba2d7ce6825fb80402684c
+classic_crop.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/image/crop/materialicons/24px.svg	7c855aaf5c6e16c665e7d9f5310d12e3bc552096e99850d4f4321338bce4a59d
+classic_download.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/file/file_download/materialicons/24px.svg	f36ef37a9435741781187cd25129ff3b74636806c4d19383a4dfe707b6046fa0
+classic_file.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/action/description/materialicons/24px.svg	ffe4041194ad06a93b1dd035c807578c85aa64262ba9e9892001d518a4f6521b
+classic_filter.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/content/filter_list/materialicons/24px.svg	da5f9ac466b2a296bdbbcee8eef2eaecf992207e83b8304451701e2e13a2bc0f
+classic_folder.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/file/folder/materialicons/24px.svg	f287ca4017ccbe8ff3c562acdd036a3ae88acb8637fb713f0c65b1b2f9a35b61
+classic_image.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/image/image/materialicons/24px.svg	6cb8813b8bd05133f2871ff948814cb258c599d5931e2a4e9bf165675d99fc07
+classic_info.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/action/info/materialicons/24px.svg	5e3fe070eee9ca124d7591296c8052943d43d412aa25193284e7fde535180aa7
+classic_menu.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/navigation/menu/materialicons/24px.svg	5222c9f8a54b1023571595636174fa96d136a3c245d80168702888151193762f
+classic_more.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/navigation/more_vert/materialicons/24px.svg	4f59e208f5babcf58c07505356ca1f109a9e1972e839b991dff19f709a28eeba
+classic_music.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/image/music_note/materialicons/24px.svg	02c754494d22c3b102fdb58e376221420001a55b7d231c99b590558621468058
+classic_next.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/navigation/chevron_right/materialicons/24px.svg	927f3948559fc75c26f4f84ec09bd1eec1e92f5ddafbea26e4a821d06c2d0dc1
+classic_palette.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/image/palette/materialicons/24px.svg	92268bcd6ca75195d1bf767fcf7b39b799b9e9b6458bb71cbdd2a3d9b6a882bc
+classic_paste.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/content/content_paste/materialicons/24px.svg	a8b8c158b795249aadba9190822aab88f3596696946b3f49c1c663b9fbfa6df8
+classic_play.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/av/play_arrow/materialicons/24px.svg	39d601c1d4199c5cadddf5f96a1f57157147d1eedc7a147cdadc29805c6d5fea
+classic_plus.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/content/add/materialicons/24px.svg	475c29758b4a689598f80099714362c0340ad3a4bc111e2d88807bbf4b0f817e
+classic_queue.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/av/playlist_play/materialicons/24px.svg	f2caedcafcbcf9d3d3f332fd111d903b48fca24d64ba89b6a3eda1cbd85bf0ef
+classic_refresh.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/navigation/refresh/materialicons/24px.svg	48954ebff577688aa2c6d5816133726035103938ab766f6f8763a5da6d0e5fb9
+classic_search.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/action/search/materialicons/24px.svg	c25d4cdca9972ef7ed9f8e9f32553d0444afd6a7cf8cc6ca9eebf5b4073ef308
+classic_settings.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/action/settings/materialicons/24px.svg	86a35d4b8dd844c6a89f6b195b1600367cb52b8465847a0e7bbc8b3365c3983d
+classic_share.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/social/share/materialicons/24px.svg	2f89f820a37732b02b2cb1c3c6441dfa210b7c846e2c6c078e4575b18f46fd4f
+classic_storage.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/device/storage/materialicons/24px.svg	1d674a55242b71379d8bdda304d41b55828a5e35773eadce180cfd0b12d1a358
+classic_swap.xml	https://github.com/google/material-design-icons/blob/4.0.0/src/action/swap_horiz/materialicons/24px.svg	f5e0fd61476f77200ded0a25f708f8a2b3e8c30312a39bf09f9d91d42a4843ff
